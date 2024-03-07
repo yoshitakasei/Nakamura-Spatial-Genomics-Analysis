@@ -1,5 +1,6 @@
 # NakamuraVisiumR-Analysis
 An analytical tool to be used with the 10X Visium platform to compare spatial gene expression values.
+Code written by Zak Doric, Yoshitaka J Sei
 
 This tool was designed with the following considerations:
 1. A 10X Visium spatial gene expression assay was completed to generate .CLOUPE file(s).
