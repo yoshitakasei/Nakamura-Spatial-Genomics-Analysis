@@ -14,5 +14,5 @@ Getting Started:
 4. Install any necessary libraries through CRAN before executing the library commands to load them. 
 5. Execute each script in their numerical order (note, script3 is optional and not needed to complete the analysis). 
 6. Use either the percell (each cell is an n) or avg (all cells are averaged together for each animal) to conduct differential gene expression analysis
-7. Example files are included, with the expected outputs given in each directory.
+7. Example files are included, with the expected outputs given in each directory. Test data can be downloaded here <https://doi.org/10.5281/zenodo.24636502>
 
